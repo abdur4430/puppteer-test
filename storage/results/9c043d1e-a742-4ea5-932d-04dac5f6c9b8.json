@@ -1,0 +1,26 @@
+{
+  "id": "9c043d1e-a742-4ea5-932d-04dac5f6c9b8",
+  "url": "https://youtu.be/R3GfuzLMPkA?feature=shared",
+  "timestamp": "2025-08-08T12:16:33.426Z",
+  "error": "Audio download failed: Failed to download audio: Cannot access video: Could not extract functions. Fallback also failed: yt-dlp not found. Please install it: pip install yt-dlp",
+  "status": "failed",
+  "error_details": {
+    "message": "Audio download failed: Failed to download audio: Cannot access video: Could not extract functions. Fallback also failed: yt-dlp not found. Please install it: pip install yt-dlp",
+    "stack": "Error: Audio download failed: Failed to download audio: Cannot access video: Could not extract functions. Fallback also failed: yt-dlp not found. Please install it: pip install yt-dlp\n    at analyzeYouTubeVideo (C:\\Users\\USER\\OneDrive\\Desktop\\youtube-analyzer\\server.js:417:23)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+    "troubleshooting": {
+      "common_causes": [
+        "Video may be private, deleted, or region-blocked",
+        "YouTube may have changed their API",
+        "Network connectivity issues",
+        "FFmpeg not properly installed"
+      ],
+      "suggestions": [
+        "Try a different YouTube video",
+        "Check if the video is publicly accessible",
+        "Verify FFmpeg installation",
+        "Update ytdl-core: npm update ytdl-core",
+        "Consider installing yt-dlp as fallback: pip install yt-dlp"
+      ]
+    }
+  }
+}

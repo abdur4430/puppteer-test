@@ -1,0 +1,11 @@
+{
+  "id": "c9b2aed3-8802-4ffc-ac18-27122b22bd41",
+  "url": "https://youtu.be/2PuFyjAs7JA?feature=shared",
+  "timestamp": "2025-08-07T19:58:38.520Z",
+  "error": "Audio conversion failed: Input stream error: Could not extract functions",
+  "status": "failed",
+  "error_details": {
+    "message": "Audio conversion failed: Input stream error: Could not extract functions",
+    "stack": "Error: Audio conversion failed: Input stream error: Could not extract functions\n    at FfmpegCommand.<anonymous> (C:\\Users\\USER\\OneDrive\\Desktop\\youtube-analyzer\\server.js:125:28)\n    at FfmpegCommand.emit (node:events:524:28)\n    at emitEnd (C:\\Users\\USER\\OneDrive\\Desktop\\youtube-analyzer\\node_modules\\fluent-ffmpeg\\lib\\processor.js:422:16)\n    at PassThrough.<anonymous> (C:\\Users\\USER\\OneDrive\\Desktop\\youtube-analyzer\\node_modules\\fluent-ffmpeg\\lib\\processor.js:453:15)\n    at PassThrough.emit (node:events:524:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+  }
+}
